@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="BIClass_DW"
+  DTS:DTSID="{0A81F890-731B-4D1E-8EA4-02033F56AD41}"
+  DTS:CreationName="OLEDB">
+  <DTS:PropertyExpression
+    DTS:Name="ServerName">@[$Project::Localhost13001BIClass_DWSa_ServerName]</DTS:PropertyExpression>
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost, 13001;User ID=sa;Initial Catalog=BIClass_DW;Provider=SQLOLEDB.1;Persist Security Info=True;Application Name=SSIS-Package-{0A81F890-731B-4D1E-8EA4-02033F56AD41}localhost, 13001.BIClass_DW.sa;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAe0IFZqL5cEqVUovESfbIHAAAAAACAAAAAAAQZgAAAAEAACAAAADf2pjoq/riJfprnb4DF0pHoDPxcgsFOK5bi5GZ9SuxzQAAAAAOgAAAAAIAACAAAACs5KxqXvy9KiNT09yz2NcNNCb6sqssI6fC2kKmJUOpkYAAAADWe0bRrxhGl0e6awJzeYsCp1hU+4/YqUQ2sWr50OjdHCb+ly0In4n+IUGf/ZGZ6hR73NbXO2PB53BZkL/AKhj/6amnwqAIDX1eYLU1RuOTTxkemKlnIvWWz1rafjtWgzCkBvxoPat79GsM3bKu6+aZqmX0QD33O5DkzhWNfH867UAAAADleQB+ysPuhiD4Xfdwl8JPXQd2fZmb53I2t37OsH2/iyaLQbkPcA5gDH+ANSZsVyTeY64CVh8wL7x0MJnyrF0A</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
